@@ -1,10 +1,15 @@
 
 ***
-# Welcome to the Research-Platform-Stock-Market wiki!
+#Research-Platform-Stock-Market
 
 ***
 # MODULES
 **Traditional Analysis**
+
 **Twitter sentiment Analysis**
+
 **Market News Analysis**
+
 **Hybrid Model**
+
+
