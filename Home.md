@@ -1,6 +1,6 @@
 
 ***
-#Research-Platform-Stock-Market
+# Research-Platform-Stock-Market
 
 ***
 # MODULES
